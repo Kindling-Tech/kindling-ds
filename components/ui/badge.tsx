@@ -22,7 +22,7 @@ const badgeVariants = cva(
       size: {
         default: "h-component-md px-sm py-2xs text-paragraph",
         md: "h-component-xs px-sm text-paragraph-sm",
-        sm: "h-5 px-xs text-paragraph-sm",
+        sm: "h-component-sm px-xs text-paragraph-sm",
       },
     },
     defaultVariants: {
